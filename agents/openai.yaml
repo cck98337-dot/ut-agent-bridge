@@ -1,0 +1,3 @@
+interface:
+  display_name: "UT Agent Bridge"
+  short_description: "Consult multiple AI assistants and verify results"
